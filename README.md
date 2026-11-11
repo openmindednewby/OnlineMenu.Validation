@@ -38,6 +38,7 @@ public class CreateMenuValidator : AbstractValidator<CreateMenuRequest>
 | `.ValidHexColor()` | Accepts `#RGB`, `#RRGGBB`, `#RRGGBBAA` |
 | `.ValidUrl()` | Validates well-formed HTTP/HTTPS URLs |
 | `.MustBeHttpsUrl()` | Absolute `https://` URL with a host only; rejects `http:`, `javascript:`, `data:`, relative and protocol-relative URLs, whitespace |
+| `.MustBeUtc()` | `DateTimeOffset` / `DateTimeOffset?` with offset zero (`Z`); null allowed |
 | `.ValidPhotoOffset()` | `double?` within -60..60 (percent), finite; null allowed |
 | `.ValidPhotoScale()` | `double?` within 0.5..3, finite; null allowed |
 | `.ValidEmail()` | Validates email format |
